@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "432196666849",
+    "project_id": "mirha-pharmacy",
+    "storage_bucket": "mirha-pharmacy.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:432196666849:android:75622487cb6b71c228fea0",
+        "android_client_info": {
+          "package_name": "com.example.mirha_pharmacy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqMDSKt27ZyucDecqyrNJ7N8cmZrHaPlk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
